@@ -18,7 +18,7 @@
   const signup = () => `<div class="panel">
     <div class="box"><h3>Get new releases by email</h3>
       <p class="small" style="margin:0">One friendly email per release. No spam.</p>
-      <form class="signup" action="https://YOUR-EMAIL-SERVICE-FORM-URL" method="post" target="_blank">
+      <form class="signup" action="http://shereenm88.github.io/AI-GUIDEBOOK/" method="post" target="_blank">
         <input type="email" name="email" placeholder="you@example.com" aria-label="Email address" required>
         <button class="btn" type="submit" data-signup>Subscribe</button></form></div>
     <div class="box bonus"><h3>${esc(S.bonus.title)}</h3><p style="margin:0">${esc(S.bonus.text)}</p></div></div>`;
